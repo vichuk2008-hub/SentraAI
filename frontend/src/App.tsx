@@ -3,7 +3,7 @@ import { MapContainer, TileLayer, CircleMarker, Popup, useMap } from 'react-leaf
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts'
 import { Activity, AlertTriangle, Bot, Building2, Car, Download, FileBarChart, Headphones, Hospital, Layers3, LayoutDashboard, Map as MapIcon, Menu, Mic, Radio, Search, Settings, ShieldCheck, Siren, UploadCloud, Users, Video, X } from 'lucide-react'
 
-const API = import.meta.env.PROD ? '' : 'http://localhost:8000'
+const API = (import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? 'http://localhost:8000' : '')).replace(/\/$/, '')
 
 type Dashboard = {
   sample_data: boolean
