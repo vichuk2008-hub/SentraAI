@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">SENTRA AI</title>
+  <desc id="desc">Orbital navigation and intelligence point logo</desc>
+  <rect width="64" height="64" rx="10" fill="#071525"/>
+  <ellipse cx="32" cy="32" rx="23" ry="12" fill="none" stroke="#1689D4" stroke-width="3" transform="rotate(-28 32 32)"/>
+  <ellipse cx="32" cy="32" rx="23" ry="12" fill="none" stroke="#F2A900" stroke-width="2" opacity=".85" transform="rotate(38 32 32)"/>
+  <circle cx="32" cy="32" r="6" fill="#24A878"/>
+  <circle cx="32" cy="32" r="2.5" fill="#F4F7FB"/>
+  <circle cx="50" cy="20" r="2.5" fill="#F2A900"/>
+</svg>
